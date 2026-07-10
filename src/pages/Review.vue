@@ -53,7 +53,7 @@ function stopResize() {
         w-1
         cursor-col-resize
         z-10
-        hover:bg-emerald-500
+        hover:bg-violet-500
         hover:bg-opacity-40
         transition-colors
         class="-right-0.5"

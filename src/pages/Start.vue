@@ -40,7 +40,7 @@ async function openRecent(path: string) {
 <template>
   <div h-full flex flex-col items-center justify-center gap-8 px-6>
     <div flex flex-col items-center gap-3>
-      <div i-lucide-mountain-snow text-5xl text-emerald-500></div>
+      <img src="/logo.png" w-16 rounded="[15%]" shadow-lg shadow-violet="500/20" />
       <h1 text-2xl font-semibold italic text-white>Plateau</h1>
       <p text-sm text-gray-500>Open a project folder to start reviewing.</p>
     </div>

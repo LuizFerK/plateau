@@ -45,7 +45,7 @@ function fileName(path: string) {
         w-1.5
         h-1.5
         rounded-full
-        bg-emerald-500
+        bg-violet-500
       ></span>
       <button
         flex

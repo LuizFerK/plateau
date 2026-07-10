@@ -13,7 +13,7 @@ const props = withDefaults(
 
 const buttonClass = computed(() => {
   if (props.variant === "primary") {
-    return "bg-emerald-500/10 text-emerald-500 hover:bg-emerald-500/20"
+    return "bg-violet-500/10 text-violet-500 hover:bg-violet-500/20"
   }
   return "bg-transparent text-gray-400 hover:text-gray-200 hover:bg-white/5"
 })

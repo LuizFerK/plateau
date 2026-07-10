@@ -100,7 +100,7 @@ onUnmounted(() => document.removeEventListener("keydown", handleShortcuts))
       >
         <div flex items-center gap-2>
           <template v-if="rootPath">
-            <div w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse></div>
+            <div w-1.5 h-1.5 rounded-full bg-violet-500 animate-pulse></div>
             {{ projectName }}
           </template>
           <template v-else>

@@ -75,7 +75,7 @@ onBeforeUnmount(() => document.removeEventListener("mousedown", onClickOutside))
           <div
             v-if="opt.value === modelValue"
             i-lucide-check
-            text-emerald-500
+            text-violet-500
             text-xs
           ></div>
         </button>
@@ -113,7 +113,7 @@ onBeforeUnmount(() => document.removeEventListener("mousedown", onClickOutside))
 }
 
 .select-trigger--open {
-  border-color: rgba(16, 185, 129, 0.5);
+  border-color: rgba(139, 92, 246, 0.5);
 }
 
 .select-dropdown {

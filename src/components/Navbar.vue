@@ -40,7 +40,7 @@ function navigate(path: string) {
       border-gray-800
     >
       <div flex items-center gap-2>
-        <div i-lucide-mountain-snow text-2xl text-emerald-500></div>
+        <img src="/logo.png" w-8 rounded="[15%]" shadow-lg shadow-violet="500/20" />
         <span text-white font-semibold italic text-xl>Plateau</span>
       </div>
       <span

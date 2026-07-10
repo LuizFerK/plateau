@@ -60,13 +60,13 @@ function goToComment(comment: ReviewComment) {
       border-gray-800
       shrink-0
     >
-      <div i-lucide-list-checks text-xl text-emerald-500></div>
+      <div i-lucide-list-checks text-xl text-violet-500></div>
       <h1 text-lg font-semibold text-white>Review summary</h1>
       <span text-sm text-gray-500>
         {{ openCount }} open · {{ resolvedCount }} resolved
       </span>
       <div flex-1></div>
-      <span v-if="feedback" text-xs text-emerald-500>{{ feedback }}</span>
+      <span v-if="feedback" text-xs text-violet-500>{{ feedback }}</span>
       <Button
         icon="i-lucide-clipboard-copy text-lg"
         variant="secondary"
@@ -120,7 +120,7 @@ function goToComment(comment: ReviewComment) {
                 cursor-pointer
                 bg-gray-800
                 text-gray-400
-                hover:text-emerald-400
+                hover:text-violet-400
                 hover:bg-gray-700
                 transition-colors
                 title="Go to file"

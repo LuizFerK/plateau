@@ -32,7 +32,7 @@ async function removePattern(pattern: string) {
 <template>
   <div h-full flex flex-col overflow-hidden>
     <div flex items-center gap-3 px-6 py-4 border-b border-gray-800 shrink-0>
-      <div i-lucide-settings text-xl text-emerald-500></div>
+      <div i-lucide-settings text-xl text-violet-500></div>
       <h1 text-lg font-semibold text-white>Settings</h1>
     </div>
 
@@ -63,7 +63,7 @@ async function removePattern(pattern: string) {
             text-gray-200
             font-mono
             outline-none
-            focus:border-emerald-500
+            focus:border-violet-500
             @keydown.enter="addPattern"
           />
           <Button

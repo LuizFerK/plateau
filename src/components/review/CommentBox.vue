@@ -21,7 +21,17 @@ const emit = defineEmits<{
 const body = ref(props.initialBody)
 const textarea = ref<HTMLTextAreaElement | null>(null)
 
-onMounted(() => textarea.value?.focus())
+onMounted(() => {
+  textarea.value?.focus()
+  autoGrow()
+})
+
+function autoGrow() {
+  const el = textarea.value
+  if (!el) return
+  el.style.height = "auto"
+  el.style.height = `${el.scrollHeight}px`
+}
 
 function save() {
   const trimmed = body.value.trim()
@@ -57,10 +67,12 @@ function handleKeydown(e: KeyboardEvent) {
       text-sm
       text-gray-200
       font-mono
-      resize-y
+      resize-none
+      overflow-hidden
       outline-none
-      focus:border-emerald-500
+      focus:border-violet-500
       @keydown="handleKeydown"
+      @input="autoGrow"
     ></textarea>
     <div flex items-center gap-2>
       <span text-xs text-gray-600>Ctrl+Enter to save, Esc to cancel</span>

@@ -422,7 +422,7 @@ onBeforeUnmount(() => {
             v-if="widget.key === 'draft' && draft"
             rounded-lg
             border
-            border-emerald-500
+            border-violet-500
             border-opacity-40
             bg-gray-900
             p-3
@@ -462,7 +462,7 @@ onBeforeUnmount(() => {
   border-radius: 2px;
 }
 .comment-drag-highlight {
-  background-color: rgba(16, 185, 129, 0.12);
+  background-color: rgba(139, 92, 246, 0.12);
 }
 
 .add-comment-glyph {
@@ -477,7 +477,7 @@ onBeforeUnmount(() => {
   height: 16px;
   margin-top: 1px;
   border-radius: 4px;
-  background-color: #10b981;
+  background-color: #8b5cf6;
   color: #0d1117;
   font-weight: 700;
   font-size: 14px;
@@ -487,10 +487,12 @@ onBeforeUnmount(() => {
 .selection-comment-button {
   display: flex;
   align-items: center;
+  width: fit-content;
+  white-space: nowrap;
   padding: 2px 8px;
   margin-top: 4px;
   border-radius: 6px;
-  background-color: #10b981;
+  background-color: #8b5cf6;
   color: #0d1117;
   font-size: 12px;
   font-weight: 600;
@@ -499,6 +501,6 @@ onBeforeUnmount(() => {
   z-index: 10;
 }
 .selection-comment-button:hover {
-  background-color: #34d399;
+  background-color: #a78bfa;
 }
 </style>

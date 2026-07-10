@@ -170,7 +170,7 @@ function dirName(path: string) {
             py-1.5
             text-left
             cursor-pointer
-            :class="index === selectedIndex ? 'bg-emerald-500/10' : 'hover:bg-white/5'"
+            :class="index === selectedIndex ? 'bg-violet-500/10' : 'hover:bg-white/5'"
             @click="pick(path)"
             @mousemove="selectedIndex = index"
           >
@@ -178,7 +178,7 @@ function dirName(path: string) {
             <span
               text-sm
               shrink-0
-              :class="index === selectedIndex ? 'text-emerald-400' : 'text-gray-300'"
+              :class="index === selectedIndex ? 'text-violet-400' : 'text-gray-300'"
             >
               {{ fileName(path) }}
             </span>

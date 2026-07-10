@@ -39,7 +39,7 @@ function handleClick() {
       text-sm
       cursor-pointer
       transition-colors
-      :class="activeTab === node.path ? 'bg-emerald-500/10 text-emerald-400' : 'text-gray-400 hover:text-gray-200 hover:bg-white/5'"
+      :class="activeTab === node.path ? 'bg-violet-500/10 text-violet-400' : 'text-gray-400 hover:text-gray-200 hover:bg-white/5'"
       :style="{ paddingLeft: 8 + depth * 14 + 'px' }"
       @click="handleClick"
     >
@@ -63,9 +63,9 @@ function handleClick() {
         v-if="!node.isDir && unresolvedCountByFile.get(node.path)"
         px-1.5
         rounded-full
-        bg-emerald-500
+        bg-violet-500
         bg-opacity-10
-        text-emerald-500
+        text-violet-500
         text-xs
         shrink-0
         >{{ unresolvedCountByFile.get(node.path) }}</span

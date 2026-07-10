@@ -32,14 +32,14 @@ async function saveEdit(body: string) {
   >
     <div flex items-center gap-2 px-3 py-1.5 bg-gray-950 border-b border-gray-800>
       <div
-        :class="comment.resolved ? 'i-lucide-check-circle-2 text-emerald-500' : 'i-lucide-message-square text-gray-500'"
+        :class="comment.resolved ? 'i-lucide-check-circle-2 text-violet-500' : 'i-lucide-message-square text-gray-500'"
         text-sm
       ></div>
       <span v-if="showLocation" text-xs text-gray-400 font-mono>
         {{ locationLabel(comment) }}
       </span>
       <span v-if="comment.type === 'selection'" text-xs text-gray-600>selection</span>
-      <span v-if="comment.resolved" text-xs text-emerald-500>resolved</span>
+      <span v-if="comment.resolved" text-xs text-violet-500>resolved</span>
       <div flex-1></div>
       <Button
         :icon="comment.resolved ? 'i-lucide-undo-2' : 'i-lucide-check'"

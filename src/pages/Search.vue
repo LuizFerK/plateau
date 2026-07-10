@@ -73,7 +73,7 @@ function goToMatch(match: SearchMatch) {
 <template>
   <div h-full flex flex-col overflow-hidden>
     <div flex items-center gap-3 px-6 py-4 border-b border-gray-800 shrink-0>
-      <div i-lucide-text-search text-xl text-emerald-500></div>
+      <div i-lucide-text-search text-xl text-violet-500></div>
       <h1 text-lg font-semibold text-white>Search</h1>
       <span v-if="matches.length" text-sm text-gray-500>
         {{ matches.length }}{{ truncated ? "+" : "" }} result(s)
@@ -82,7 +82,7 @@ function goToMatch(match: SearchMatch) {
     </div>
 
     <div flex items-center gap-2 px-6 py-3 border-b border-gray-800 shrink-0>
-      <div flex-1 flex items-center gap-2 px-3 py-2 rounded-lg bg-gray-950 border border-gray-700 focus-within:border-emerald-500>
+      <div flex-1 flex items-center gap-2 px-3 py-2 rounded-lg bg-gray-950 border border-gray-700 focus-within:border-violet-500>
         <div i-lucide-search text-gray-500></div>
         <input
           ref="input"
@@ -101,7 +101,7 @@ function goToMatch(match: SearchMatch) {
         rounded-lg
         cursor-pointer
         transition-colors
-        :class="caseSensitive ? 'bg-emerald-500/15 text-emerald-400' : 'text-gray-500 hover:text-gray-300 hover:bg-white/5'"
+        :class="caseSensitive ? 'bg-violet-500/15 text-violet-400' : 'text-gray-500 hover:text-gray-300 hover:bg-white/5'"
         title="Case sensitive"
         @click="caseSensitive = !caseSensitive"
       >
@@ -112,7 +112,7 @@ function goToMatch(match: SearchMatch) {
         rounded-lg
         cursor-pointer
         transition-colors
-        :class="wholeWord ? 'bg-emerald-500/15 text-emerald-400' : 'text-gray-500 hover:text-gray-300 hover:bg-white/5'"
+        :class="wholeWord ? 'bg-violet-500/15 text-violet-400' : 'text-gray-500 hover:text-gray-300 hover:bg-white/5'"
         title="Match whole word"
         @click="wholeWord = !wholeWord"
       >
@@ -169,9 +169,9 @@ function goToMatch(match: SearchMatch) {
                 <template v-for="(segment, index) in segments(match.text)" :key="index">
                   <mark
                     v-if="segment.hit"
-                    bg-emerald-500
+                    bg-violet-500
                     bg-opacity-25
-                    text-emerald-300
+                    text-violet-300
                     rounded-sm
                     >{{ segment.text }}</mark
                   >

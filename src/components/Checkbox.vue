@@ -26,8 +26,8 @@ const model = defineModel<boolean>({ required: true })
 }
 
 .checkbox:checked {
-  background: rgba(16, 185, 129, 0.15);
-  border-color: rgba(16, 185, 129, 0.5);
+  background: rgba(139, 92, 246, 0.15);
+  border-color: rgba(139, 92, 246, 0.5);
 }
 
 .checkbox:checked::after {
@@ -37,7 +37,7 @@ const model = defineModel<boolean>({ required: true })
   top: 1px;
   width: 5px;
   height: 9px;
-  border: solid #10b981;
+  border: solid #8b5cf6;
   border-width: 0 2px 2px 0;
   transform: rotate(45deg);
 }

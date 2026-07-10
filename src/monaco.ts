@@ -26,8 +26,8 @@ monaco.editor.defineTheme("plateau-dark", {
   inherit: true,
   rules: [],
   colors: {
-    "editor.background": "#0d1117",
-    "editorGutter.background": "#0d1117",
+    "editor.background": "#030712",
+    "editorGutter.background": "#030712",
     "editorLineNumber.foreground": "#4b5563",
     "editorLineNumber.activeForeground": "#9ca3af",
   },
